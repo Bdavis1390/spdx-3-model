@@ -1,0 +1,4 @@
+Standalone synthetic fixture: JSON Schema PASS, SHACL PASS, RDF checks PASS {'originatedBy': 'unknown', 'verifiedUsing': 'withheld'}
+PR #498 unchanged baseline: JSON Schema PASS, SHACL PASS, RDF checks PASS {}
+PR #498 baseline with both markers: JSON Schema PASS, SHACL PASS, RDF checks PASS {'originatedBy': 'unknown', 'verifiedUsing': 'withheld'}
+Other package fields preserved; no tool-version marker added.
