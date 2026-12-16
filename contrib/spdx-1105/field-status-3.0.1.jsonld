@@ -1,0 +1,50 @@
+{
+  "@context": "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+  "@graph": [
+    {
+      "@id": "_:ci-separate-statuses",
+      "type": "CreationInfo",
+      "created": "2026-12-01T00:00:00Z",
+      "specVersion": "3.0.1",
+      "createdBy": [
+        "https://example.com/field-status/fixtures/separate-statuses/author"
+      ]
+    },
+    {
+      "spdxId": "https://example.com/field-status/fixtures/separate-statuses/author",
+      "type": "Organization",
+      "creationInfo": "_:ci-separate-statuses",
+      "name": "Synthetic author"
+    },
+    {
+      "spdxId": "https://example.com/field-status/fixtures/separate-statuses/component",
+      "type": "software_Package",
+      "creationInfo": "_:ci-separate-statuses",
+      "name": "Synthetic component"
+    },
+    {
+      "spdxId": "https://example.com/field-status/fixtures/separate-statuses/tool",
+      "type": "Tool",
+      "creationInfo": "_:ci-separate-statuses",
+      "name": "Synthetic SBOM tool"
+    },
+    {
+      "type": "Annotation",
+      "spdxId": "https://example.com/field-status/fixtures/separate-statuses/component-producer",
+      "creationInfo": "_:ci-separate-statuses",
+      "subject": "https://example.com/field-status/fixtures/separate-statuses/component",
+      "annotationType": "other",
+      "contentType": "application/json",
+      "statement": "{\"convention\": \"https://example.com/field-status/v1\", \"field\": \"https://spdx.org/rdf/3.0.1/terms/Core/originatedBy\", \"status\": \"unknown\"}"
+    },
+    {
+      "type": "Annotation",
+      "spdxId": "https://example.com/field-status/fixtures/separate-statuses/component-hash",
+      "creationInfo": "_:ci-separate-statuses",
+      "subject": "https://example.com/field-status/fixtures/separate-statuses/component",
+      "annotationType": "other",
+      "contentType": "application/json",
+      "statement": "{\"convention\": \"https://example.com/field-status/v1\", \"field\": \"https://spdx.org/rdf/3.0.1/terms/Core/verifiedUsing\", \"status\": \"withheld\"}"
+    }
+  ]
+}
